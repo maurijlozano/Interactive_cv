@@ -1,0 +1,342 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Dr. Mauricio Javier Lozano — CV Interactivo</title>
+  <meta name="description" content="CV interactivo del Dr. Mauricio Javier Lozano — Investigador Adjunto CONICET (IBBM-UNLP), Bioinformática, Genómica Microbiana y Simbiosis." />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@400;600;700&family=Space+Grotesk:wght@500;600;700&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="css/styles.css" />
+</head>
+<body>
+  <!-- Barra de navegación superior -->
+  <header class="top-nav" id="top-nav">
+    <div class="nav-inner">
+      <a href="#portada" class="brand">
+        <span class="brand-dot"></span>
+        <span>MJL<span class="brand-sub">·Bioinfo</span></span>
+      </a>
+      <nav class="nav-links" aria-label="Navegación principal">
+        <a href="#resumen" data-i18n="nav.summary">Resumen</a>
+        <a href="#lineas" data-i18n="nav.lines">Líneas</a>
+        <a href="#formacion" data-i18n="nav.education">Formación</a>
+        <a href="#docencia" data-i18n="nav.teaching">Docencia</a>
+        <a href="#rrhh" data-i18n="nav.hr">RR.HH.</a>
+        <a href="#publicaciones" data-i18n="nav.publications">Publicaciones</a>
+        <a href="#congresos" data-i18n="nav.conferences">Congresos</a>
+        <a href="#gestion" data-i18n="nav.management">Gestión</a>
+        <a href="#financiamiento" data-i18n="nav.grants">Financiamiento</a>
+        <a href="#software" data-i18n="nav.software">Software</a>
+      </nav>
+      <div class="nav-actions">
+        <div class="lang-toggle" role="group" aria-label="Idioma / Language">
+          <button class="lang-btn active" data-lang="es">ES</button>
+          <button class="lang-btn" data-lang="en">EN</button>
+        </div>
+        <button class="nav-toggle" id="nav-toggle" aria-label="Abrir menú" aria-expanded="false">☰</button>
+      </div>
+    </div>
+    <div class="mobile-menu" id="mobile-menu" hidden>
+      <a href="#resumen" data-i18n="spy.summary">Resumen Gráfico</a>
+      <a href="#lineas" data-i18n="lines.title">Líneas de Investigación</a>
+      <a href="#formacion" data-i18n="edu.title">Formación y Títulos</a>
+      <a href="#docencia" data-i18n="teach.title">Antecedentes Docentes</a>
+      <a href="#rrhh" data-i18n="hr.title">Recursos Humanos</a>
+      <a href="#publicaciones" data-i18n="pub.title">Publicaciones</a>
+      <a href="#congresos" data-i18n="conf.title">Congresos</a>
+      <a href="#gestion" data-i18n="mgmt.title">Gestión</a>
+      <a href="#financiamiento" data-i18n="grants.title">Financiamiento</a>
+      <a href="#software" data-i18n="soft.title">Software y Premios</a>
+    </div>
+  </header>
+
+  <!-- Índice lateral flotante (Scroll-Spy) -->
+  <aside class="scroll-spy" aria-label="Índice rápido">
+    <a href="#portada" data-section="portada" title="Portada 3D"><span data-i18n="spy.hero">Portada</span></a>
+    <a href="#resumen" data-section="resumen" title="Resumen Gráfico"><span data-i18n="spy.summary">Resumen</span></a>
+    <a href="#lineas" data-section="lineas" title="Líneas de Investigación"><span data-i18n="nav.lines">Líneas</span></a>
+    <a href="#formacion" data-section="formacion" title="Formación y Títulos"><span data-i18n="nav.education">Formación</span></a>
+    <a href="#docencia" data-section="docencia" title="Antecedentes Docentes"><span data-i18n="nav.teaching">Docencia</span></a>
+    <a href="#rrhh" data-section="rrhh" title="Formación de RR.HH."><span data-i18n="nav.hr">RR.HH.</span></a>
+    <a href="#publicaciones" data-section="publicaciones" title="Publicaciones"><span data-i18n="nav.publications">Publicaciones</span></a>
+    <a href="#congresos" data-section="congresos" title="Congresos"><span data-i18n="nav.conferences">Congresos</span></a>
+    <a href="#gestion" data-section="gestion" title="Gestión"><span data-i18n="nav.management">Gestión</span></a>
+    <a href="#financiamiento" data-section="financiamiento" title="Financiamiento"><span data-i18n="nav.grants">Financiamiento</span></a>
+    <a href="#software" data-section="software" title="Software y Premios"><span data-i18n="nav.software">Software</span></a>
+  </aside>
+
+  <!-- PORTADA 3D -->
+  <section class="hero" id="portada">
+    <canvas id="hero-canvas" aria-hidden="true"></canvas>
+    <div class="hero-vignette" aria-hidden="true"></div>
+
+    <div class="hero-content container">
+      <div class="hero-left">
+        <div class="identity-row">
+          <div class="avatar-frame">
+            <img src="IMG_20260821_083652.jpg" alt="Foto de perfil de Mauricio Javier Lozano" class="avatar-img" />
+          </div>
+          <div class="identity-meta">
+            <span class="status-pill">CONICET · IBBM · UNLP</span>
+            <p class="location-text">La Plata, Buenos Aires, Argentina</p>
+          </div>
+        </div>
+
+        <h1 class="hero-title">Mauricio Javier <span class="accent-gradient">Lozano</span></h1>
+        <p class="hero-subtitle" data-i18n="hero.subtitle">Investigador Adjunto CONICET · Doctor en Ciencias Exactas · Bioquímico · Profesor en Bioinformática</p>
+        <p class="hero-desc" data-i18n="hero.desc">
+          Genómica comparativa de bacterias simbióticas, evolución del uso de codones, pequeños marcos de lectura abiertos (smORFs), proteínas desordenadas (IDPs) y desarrollo de herramientas bioinformáticas open source.
+        </p>
+
+        <div class="hero-links">
+          <a href="https://orcid.org/0000-0001-5253-7182" target="_blank" rel="noopener noreferrer" class="btn-chip btn-orcid">
+            <span class="chip-dot"></span> ORCID 0000-0001-5253-7182
+          </a>
+          <a href="https://scholar.google.com/citations?user=dVO8BA4AAAAJ&hl=es" target="_blank" rel="noopener noreferrer" class="btn-chip">
+            Google Scholar
+          </a>
+          <a href="https://github.com/maurijlozano" target="_blank" rel="noopener noreferrer" class="btn-chip">
+            GitHub
+          </a>
+          <a href="mailto:mjlozano@biol.unlp.edu.ar" class="btn-chip">
+            mjlozano@biol.unlp.edu.ar
+          </a>
+        </div>
+
+        <div class="hero-controls-row">
+          <div class="scene-controls" role="group" aria-label="Control de escena 3D">
+            <span class="scene-label" data-i18n="hero.modelLabel">Modelo 3D:</span>
+            <button class="scene-btn active" data-mode="all" data-i18n="hero.modeAll">Genoma + Hélice</button>
+            <button class="scene-btn" data-mode="genome" data-i18n="hero.modeGenome">Plásmidos Multipartitos</button>
+            <button class="scene-btn" data-mode="helix" data-i18n="hero.modeHelix">Hélice &amp; Codones</button>
+          </div>
+          <div class="hero-lang-box" role="group" aria-label="Seleccionar idioma">
+            <span class="scene-label" data-i18n="hero.langLabel">Idioma:</span>
+            <button class="lang-btn active" data-lang="es">Español</button>
+            <button class="lang-btn" data-lang="en">English</button>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <a href="#resumen" class="scroll-cue" aria-label="Ir al resumen gráfico">
+      <span data-i18n="hero.scrollCue">Resumen gráfico y métricas</span>
+      <span class="scroll-arrow">↓</span>
+    </a>
+  </section>
+
+  <!-- 1. PRIMERA SECCIÓN: RESUMEN GRÁFICO DE ANTECEDENTES PRINCIPALES -->
+  <section class="section" id="resumen">
+    <div class="container">
+      <div class="section-header">
+        <span class="section-kicker" data-i18n="summary.kicker">Panorama Científico</span>
+        <h2 data-i18n="summary.title">Resumen Gráfico de Antecedentes</h2>
+        <p class="section-lead" data-i18n="summary.lead">Indicadores bibliométricos verificados (CV, ORCID y OpenAlex / Google Scholar), producción de los últimos 5 años y publicaciones destacadas.</p>
+      </div>
+
+      <!-- KPIs -->
+      <div class="kpi-grid" id="kpi-grid"></div>
+
+      <!-- Gráficos: Barras solapadas 5 años + Cuartiles -->
+      <div class="charts-grid">
+        <div class="glass-card chart-card">
+          <div class="card-head">
+            <h3 data-i18n="summary.chart5Title">Publicaciones últimos 5 años (2022–2026)</h3>
+            <span class="badge-mono" data-i18n="summary.chart5Badge">Barras solapadas</span>
+          </div>
+          <p class="card-sub" data-i18n="summary.chart5Sub">Comparación entre publicaciones totales anuales y aquellas como primer autor o autor responsable.</p>
+          <div id="chart-5years"></div>
+        </div>
+
+        <div class="glass-card chart-card">
+          <div class="card-head">
+            <h3 data-i18n="summary.chartQTitle">Calidad Editorial (Q1–Q4) y Autoría</h3>
+            <span class="badge-mono" data-i18n="summary.chartQBadge">38 Artículos</span>
+          </div>
+          <p class="card-sub" data-i18n="summary.chartQSub">Distribución por cuartil de revista y rol desempeñado en publicaciones científicas con referato.</p>
+          <div id="chart-quartiles"></div>
+        </div>
+      </div>
+
+      <!-- Destacados: Más citadas / Primer autor / Autor responsable -->
+      <div class="glass-card highlights-card">
+        <div class="highlights-head">
+          <div>
+            <h3 data-i18n="summary.hlTitle">Publicaciones Destacadas</h3>
+            <p class="card-sub" data-i18n="summary.hlSub">Acceso directo a los artículos más citados y a la producción como autor líder.</p>
+          </div>
+          <div class="tab-group" id="highlight-tabs" role="tablist">
+            <button class="tab-btn active" data-tab="cited" role="tab" aria-selected="true" data-i18n="summary.tabCited">Más Citadas</button>
+            <button class="tab-btn" data-tab="corresponding" role="tab" aria-selected="false" data-i18n="summary.tabCorr">Autor Responsable (9)</button>
+            <button class="tab-btn" data-tab="first" role="tab" aria-selected="false" data-i18n="summary.tabFirst">Primer Autor (5)</button>
+          </div>
+        </div>
+        <div id="highlight-list" class="highlight-list"></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- 2. LÍNEAS DE INVESTIGACIÓN -->
+  <section class="section section-alt" id="lineas">
+    <div class="container">
+      <div class="section-header">
+        <span class="section-kicker" data-i18n="lines.kicker">Ejes Temáticos</span>
+        <h2 data-i18n="lines.title">Líneas de Investigación</h2>
+        <p class="section-lead" data-i18n="lines.lead">Articulación entre microbiología experimental, genómica evolutiva y desarrollo de software bioinformático.</p>
+      </div>
+      <div id="research-lines-grid" class="lines-grid"></div>
+    </div>
+  </section>
+
+  <!-- 3. FORMACIÓN Y TÍTULOS UNIVERSITARIOS -->
+  <section class="section" id="formacion">
+    <div class="container">
+      <div class="section-header">
+        <span class="section-kicker" data-i18n="edu.kicker">Trayectoria Académica</span>
+        <h2 data-i18n="edu.title">Formación y Títulos Universitarios</h2>
+      </div>
+      <div id="education-content"></div>
+    </div>
+  </section>
+
+  <!-- 4. ANTECEDENTES DOCENTES -->
+  <section class="section section-alt" id="docencia">
+    <div class="container">
+      <div class="section-header">
+        <span class="section-kicker" data-i18n="teach.kicker">Carrera Científica y Docencia</span>
+        <h2 data-i18n="teach.title">Antecedentes Docentes y Posición CONICET</h2>
+      </div>
+      <div id="teaching-content"></div>
+    </div>
+  </section>
+
+  <!-- 5. FORMACIÓN DE RECURSOS HUMANOS -->
+  <section class="section" id="rrhh">
+    <div class="container">
+      <div class="section-header">
+        <span class="section-kicker" data-i18n="hr.kicker">Dirección y Mentoría</span>
+        <h2 data-i18n="hr.title">Formación de Recursos Humanos</h2>
+      </div>
+      <div id="hr-content"></div>
+    </div>
+  </section>
+
+  <!-- 6. PUBLICACIONES -->
+  <section class="section section-alt" id="publicaciones">
+    <div class="container">
+      <div class="section-header">
+        <span class="section-kicker" data-i18n="pub.kicker">Producción Científica Verificada</span>
+        <h2 data-i18n="pub.title">Publicaciones Científicas</h2>
+        <p class="section-lead" data-i18n="pub.lead">Cada artículo incluye enlace directo vía DOI y clasificación de cuartil (Q1–Q4) verificada con ORCID y OpenAlex.</p>
+      </div>
+
+      <div class="pub-subtabs" id="pub-subtabs">
+        <button class="tab-btn active" data-pubtab="articles" data-i18n="pub.tabArticles">Artículos en Revistas (38)</button>
+        <button class="tab-btn" data-pubtab="books" data-i18n="pub.tabBooks">Libros y Capítulos (4)</button>
+        <button class="tab-btn" data-pubtab="preprints" data-i18n="pub.tabPreprints">Preprints (10)</button>
+      </div>
+
+      <div id="articles-controls" class="filter-bar">
+        <input type="search" id="pub-search" class="search-input" placeholder="Buscar por título, revista, autor o año..." aria-label="Buscar publicaciones" data-i18n-placeholder="pub.searchPlaceholder" />
+        <select id="pub-quartile" class="select-input" aria-label="Filtrar por cuartil">
+          <option value="all" data-i18n="pub.allQuartiles">Todos los cuartiles</option>
+          <option value="Q1">Q1 (21)</option>
+          <option value="Q2">Q2 (12)</option>
+          <option value="Q3">Q3 (4)</option>
+          <option value="NA" data-i18n="pub.naQuartile">S/C (1)</option>
+        </select>
+        <select id="pub-role" class="select-input" aria-label="Filtrar por rol">
+          <option value="all" data-i18n="pub.allRoles">Todos los roles</option>
+          <option value="corresponding" data-i18n="pub.roleCorr">Autor responsable (9)</option>
+          <option value="first" data-i18n="pub.roleFirst">Primer autor (5)</option>
+          <option value="second_third" data-i18n="pub.roleSecondThird">2do/3er autor (9)</option>
+          <option value="coauthor" data-i18n="pub.roleCoauthor">Coautor (15)</option>
+        </select>
+        <span id="pub-count" class="count-pill">38 resultados</span>
+      </div>
+
+      <div id="publications-list" class="pub-list"></div>
+    </div>
+  </section>
+
+  <!-- 7. PRESENTACIONES EN CONGRESOS -->
+  <section class="section" id="congresos">
+    <div class="container">
+      <div class="section-header">
+        <span class="section-kicker" data-i18n="conf.kicker">Divulgación Científica</span>
+        <h2 data-i18n="conf.titleFull">Presentaciones en Congresos (88)</h2>
+        <p class="section-lead" data-i18n="conf.lead">Comunicaciones orales, charlas cortas y pósters en congresos nacionales e internacionales (2005–2026).</p>
+      </div>
+
+      <div class="filter-bar">
+        <input type="search" id="conf-search" class="search-input" placeholder="Buscar por congreso, título, ciudad o autor..." aria-label="Buscar congresos" data-i18n-placeholder="conf.searchPlaceholder" />
+        <select id="conf-year" class="select-input" aria-label="Filtrar por período">
+          <option value="all" data-i18n="conf.allYears">Todos los años (2005–2026)</option>
+          <option value="2024-2026">2024 – 2026</option>
+          <option value="2020-2023">2020 – 2023</option>
+          <option value="2015-2019">2015 – 2019</option>
+          <option value="2005-2014">2005 – 2014</option>
+        </select>
+        <span id="conf-count" class="count-pill">88 presentaciones</span>
+      </div>
+
+      <div id="conferences-list" class="conf-list"></div>
+      <div class="center-action">
+        <button id="conf-toggle-btn" class="btn-secondary">Ver todas las presentaciones (88)</button>
+      </div>
+    </div>
+  </section>
+
+  <!-- 8. ANTECEDENTES EN GESTIÓN -->
+  <section class="section section-alt" id="gestion">
+    <div class="container">
+      <div class="section-header">
+        <span class="section-kicker" data-i18n="mgmt.kicker">Evaluación y Gobierno Universitario</span>
+        <h2 data-i18n="mgmt.titleFull">Antecedentes en Gestión</h2>
+      </div>
+      <div id="management-content"></div>
+    </div>
+  </section>
+
+  <!-- 9. FUENTES DE FINANCIAMIENTO CIENTÍFICO -->
+  <section class="section" id="financiamiento">
+    <div class="container">
+      <div class="section-header">
+        <span class="section-kicker" data-i18n="grants.kicker">Subsidios y Consorcios Internacionales</span>
+        <h2 data-i18n="grants.titleFull">Fuentes de Financiamiento Científico</h2>
+      </div>
+      <div id="grants-content"></div>
+    </div>
+  </section>
+
+  <!-- 10. SOFTWARE BIOINFORMÁTICO Y DISTINCIONES -->
+  <section class="section section-alt" id="software">
+    <div class="container">
+      <div class="section-header">
+        <span class="section-kicker" data-i18n="soft.kicker">Código Abierto y Reconocimientos</span>
+        <h2 data-i18n="soft.titleFull">Software Bioinformático y Distinciones</h2>
+      </div>
+      <div id="software-awards-content"></div>
+    </div>
+  </section>
+
+  <footer class="footer">
+    <div class="container footer-inner">
+      <div>
+        <strong>Dr. Mauricio Javier Lozano</strong> · IBBM (CONICET / FCE-UNLP)
+        <p class="footer-note" data-i18n="footer.note">Datos verificados contra CURRICULUM MJL.doc.docx, ORCID (0000-0001-5253-7182) y OpenAlex. Actualizado 2026.</p>
+      </div>
+      <div class="footer-links">
+        <a href="https://orcid.org/0000-0001-5253-7182" target="_blank" rel="noopener noreferrer">ORCID</a>
+        <a href="https://scholar.google.com/citations?user=dVO8BA4AAAAJ&hl=es" target="_blank" rel="noopener noreferrer">Google Scholar</a>
+        <a href="https://github.com/maurijlozano" target="_blank" rel="noopener noreferrer">GitHub</a>
+        <a href="#portada" data-i18n="footer.top">↑ Volver arriba</a>
+      </div>
+    </div>
+  </footer>
+
+  <script type="module" src="js/main.js"></script>
+</body>
+</html>
